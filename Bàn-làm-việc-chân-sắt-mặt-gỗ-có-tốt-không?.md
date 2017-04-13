@@ -1,0 +1,10 @@
+Nội thất Hòa Phát là một trong những thương hiệu nội thất hàng đầu hiện nay với những mẫu [bàn làm việc](http://noithat247.net/ban-lam-viec) chân sắt chất lượng tốt nhất giá cả phải chăng. Không những thế, Hòa Phát còn luôn nỗ lực để mang đến cho khách hàng những dòng sản phẩm mới nhất, hiện đại, với nhiều tính năng vượt trội đáp ứng nhu cầu của khách hàng.
+
+**Bàn làm việc chân sắt mặt gỗ được ưa chuộng**
+
+Đến với Hòa Phát, các mẫu sản phẩm nội thất luôn mới mẻ và hiện đại mang đến sự sang trọng và khỏe khoắn. Với chất liệu bền chắc và màu sắc vô cùng tinh tế, bàn làm việc chân sắt mặt gỗ được rất nhiều khách hàng ưa chuộng trong thời gian gần đây.
+![http://noithat247.net/upload/sanpham/1549-ban-cum-arr2.jpg](http://noithat247.net/upload/sanpham/1549-ban-cum-arr2.jpg)
+
+Với mặt bàn được làm bằng gỗ công nghiệp phủ Melamine và sơn tĩnh điện màu sắc trang nhã, kiểu dáng sang trọng và hiện đại, giúp bàn luôn bền như mới dù sử dụng lâu dài .Điểm đặc biệt của loại bàn làm việc khi chúng có khả năng phù hợp với nhiều loại phòng làm việc khác nhau, nhất là những văn phòng hướng đến sự hiện đại, trẻ, trung năng động. Chân bàn được làm bằng sắt nên vô cùng chắc chắn với đa dạng các kiểu dáng thiết kế, màu sắc tươi sáng và bắt mắt gây được ấn tượng cho đối tác khi đến với văn phòng của bạn và nhân viên trong văn phòng cũng cảm thấy hào hứng để làm việc giúp công việc hiệu quả. Đây là kiểu bàn làm việc chân sắt mới nhất của Hoà Phát, với mặt bàn được thiết kế theo kiểu module với tông màu chủ đạo là màu vân gỗ sáng, hoặc những màu trung tính như ghi sáng, ghi trắng ghi chì hay … kết hợp phần chân sắt sáng bóng rất phù hợp cho những không gian văn phòng hiện đại.
+
+Hiện nay, loại bàn làm việc chân sắt rất phổ biến trong các văn phòng làm việc, chúng có chất lượng rất tốt và hoàn toàn đáp ứng nhu cầu sử dụng trong thời gian dài nhưng không hề bị hư hỏng
